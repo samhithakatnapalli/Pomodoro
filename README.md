@@ -12,7 +12,7 @@ A clean and functional Pomodoro Timer built using **Python & Tkinter**, designed
 - Visual progress tracking using check marks
 - Custom UI with colors, fonts, and image support
 
-## 🛠️ Tech Stack
+## Tech Stack
 - Python
 - Tkinter (GUI)
 - Math module
